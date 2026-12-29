@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: run prettier
-        uses: creyD/prettier_action@v4.6
+        uses: creyD/prettier_action@v4.7.0
         with:
           dry: true
           prettier_options: "--check ."
